@@ -1,0 +1,11 @@
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\bin\Debug\WorkDB_Kanaeva.exe.config
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\bin\Debug\WorkDB_Kanaeva.exe
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\bin\Debug\WorkDB_Kanaeva.pdb
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.csproj.AssemblyReference.cache
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.Authorization_frm.resources
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.Properties.Resources.resources
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.csproj.GenerateResource.cache
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.csproj.CoreCompileInputs.cache
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.exe
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.pdb
+C:\Users\home\source\repos\WorkDB_Kanaeva\WorkDB_Kanaeva\obj\Debug\WorkDB_Kanaeva.exe.config
